@@ -65,7 +65,7 @@ const PaymentEvents = () => {
   };
 
   const getBlockCypherUrl = (txHash) => {
-    return `https://live.blockcypher.com/btc-testnet/tx/${txHash}/`;
+    return `https://blockstream.info/testnet/tx/${txHash}/`;
   };
 
   const truncateHash = (hash) => {
