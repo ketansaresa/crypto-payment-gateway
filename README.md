@@ -59,7 +59,7 @@ npm install
 npm start
 ```
 
-Visit: http://localhost:3000
+Visit: https://crypto-payment-gateway-qmp85mka6-ketan-saresas-projects.vercel.app
 
 ## Database
 - Connection: `DATABASE_URL`
