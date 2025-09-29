@@ -80,7 +80,7 @@ Visit: http://localhost:3000
    - Every minute: expire old pending payments
 
 ## API Endpoints
-Base URL: `http://localhost:3001/api`
+Base URL: `[Crypto Payment Gateway](https://crypto-payment-gateway-qmp85mka6-ketan-saresas-projects.vercel.app/)`
 
 - GET `/health` → service status
 - POST `/payment-request` → create a payment
